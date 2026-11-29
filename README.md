@@ -1,11 +1,11 @@
 # UK business check API for JavaScript
 
-[![CI](https://github.com/vardic-dev/uk-business-check-js/actions/workflows/ci.yml/badge.svg)](https://github.com/vardic-dev/uk-business-check-js/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![npm](https://img.shields.io/npm/v/@vardic/uk-business-check)](https://www.npmjs.com/package/@vardic/uk-business-check) [![CI](https://github.com/vardic-dev/uk-business-check-js/actions/workflows/ci.yml/badge.svg)](https://github.com/vardic-dev/uk-business-check-js/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
 Check any UK company with one call: Companies House status, filings and overdue flags, charity status, an optional EORI check, and plain risk flags on top.
 
 ```js
-import { BusinessCheck } from 'vardic-uk-business-check';
+import { BusinessCheck } from '@vardic/uk-business-check';
 
 const api = new BusinessCheck(); // reads VARDIC_API_KEY
 const { data } = await api.check('00445790'); // Tesco PLC
@@ -20,7 +20,7 @@ for (const f of data.flags) console.log(f.severity, f.message);
 ## Install
 
 ```sh
-npm install github:vardic-dev/uk-business-check-js
+npm install @vardic/uk-business-check
 ```
 
 No dependencies. Needs a global `fetch`: Node 18+, Deno, Bun or an edge runtime.
@@ -51,7 +51,7 @@ Every account gets a `vd_test_` key as well as a live key. It returns made-up da
 ```js
 await api.watch('00445790', 'https://example.com/hooks/vardic');
 
-import { verifyWebhook } from 'vardic-uk-business-check';
+import { verifyWebhook } from '@vardic/uk-business-check';
 const ok = await verifyWebhook(rawBody, req.headers['vardic-signature'], process.env.VARDIC_WEBHOOK_SECRET);
 ```
 
