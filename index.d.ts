@@ -14,7 +14,7 @@ export class VardicApiError extends Error { status: number; code: string; body: 
 export class BusinessCheck {
   constructor(opts?: { apiKey?: string; baseUrl?: string; timeoutMs?: number; fetch?: typeof fetch });
   check(companyNumber: string, opts?: { vat?: string; eori?: string; include?: string | string[] }): Promise<{ data: Check; meta: Meta }>;
-  search(name: string): Promise<{ data: { items: { number: string; name: string; status: string }[] }; meta: Meta }>;
+  search(name: string): Promise<{ data: { items: { number: string; name: string; status: string | null; incorporatedOn?: string | null; postcode?: string | null }[] }; meta: Meta }>;
   vat(vatNumber: string): Promise<{ data: Check['vat']; meta: Meta }>;
   eori(eoriNumber: string): Promise<{ data: Check['eori']; meta: Meta }>;
   watch(companyNumber: string, url: string, opts?: { events?: string[]; emailDigest?: boolean }): Promise<{ data: { id: string } }>;
