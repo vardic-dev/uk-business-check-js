@@ -1,5 +1,7 @@
 # UK business check API for JavaScript
 
+[![CI](https://github.com/vardic-dev/uk-business-check-js/actions/workflows/ci.yml/badge.svg)](https://github.com/vardic-dev/uk-business-check-js/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 Check any UK company with one call: Companies House status, filings and overdue flags, charity status, an optional EORI check, and plain risk flags on top.
 
 ```js
@@ -68,6 +70,10 @@ Free plan: 50 checks a month, no card needed. Paid plans start at £29 a month f
 - Get a free key: https://vardic.dev/signup
 - API docs: https://vardic.dev/docs/business
 - Python client: https://github.com/vardic-dev/uk-business-check-python
+- Examples: [examples/](examples/)
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
+- Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Security: [SECURITY.md](SECURITY.md)
 
 ## Data
 

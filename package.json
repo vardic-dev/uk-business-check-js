@@ -1,16 +1,39 @@
 {
   "name": "vardic-uk-business-check",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "UK business check API client: Companies House status and filings, charity status and EORI checks in one call, with risk flags and webhooks.",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
-  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
-  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
-  "engines": { "node": ">=18" },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": ["index.js", "index.d.ts", "README.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "keywords": ["companies house", "companies house api", "company check", "kyb", "know your business", "eori", "charity commission", "risk flags", "webhooks", "uk"],
   "homepage": "https://vardic.dev/business",
-  "repository": { "type": "git", "url": "git+https://github.com/vardic-dev/uk-business-check-js.git" },
+  "bugs": {
+    "url": "https://github.com/vardic-dev/uk-business-check-js/issues",
+    "email": "hello@vardic.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vardic-dev/uk-business-check-js.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "license": "MIT",
   "author": "Vardic <hello@vardic.dev>"
 }
